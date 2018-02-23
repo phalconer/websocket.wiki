@@ -1,5 +1,5 @@
 # WebSocket行情API<br>
- >  **适用于 huobi.pro**<br>
+ >  **适用于 zhaobi.pro**<br>
 
 * [WebSocket API简介](WS_introduction)<br>
 * [请求与订阅说明](WS_request)<br>

@@ -802,7 +802,7 @@ list字段说明
     "source": "api",
     "state": "filled",
     "canceled-at": 0,
-    "exchange": "huobi",
+    "exchange": "zhaobi",
     "batch": ""
   }
 }
@@ -912,7 +912,7 @@ list字段说明
       "source": "api",
       "state": "filled",
       "canceled-at": 0,
-      "exchange": "huobi",
+      "exchange": "zhaobi",
       "batch": ""
     }
   ]

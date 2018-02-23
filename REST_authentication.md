@@ -9,7 +9,7 @@
 基于安全考虑，除行情API 外的 API 请求都必须进行签名运算。一个合法的请求由以下几部分组成：
 
  - 方法请求地址
-   即访问服务器地址：api.huobi.pro后面跟上方法名，比如api.huobi.pro/v1/order/orders。
+   即访问服务器地址：api.zhaobi.pro后面跟上方法名，比如api.zhaobi.pro/v1/order/orders。
 
  - API 访问密钥（AccessKeyId）
    您申请的 APIKEY 中的AccessKey。
@@ -34,7 +34,7 @@
 例：
 
 ```
-https://api.huobi.pro/v1/order/orders?
+https://api.zhaobi.pro/v1/order/orders?
 AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx
 &SignatureMethod=HmacSHA256
 &SignatureVersion=2
@@ -54,7 +54,7 @@ API 请求在通过 Internet 发送的过程中极有可能被篡改。为了确
 因为使用 HMAC 进行签名计算时，使用不同内容计算得到的结果会完全不同。所以在进行签名计算前，请先对请求进行规范化处理。下面以查询某订单详情请求为例进行说明
 
 ```
-https://api.huobi.pro/v1/order/orders?
+https://api.zhaobi.pro/v1/order/orders?
 AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx
 &SignatureMethod=HmacSHA256
 &SignatureVersion=2
@@ -71,7 +71,7 @@ GET\n
 3. 添加小写的访问地址，后面添加换行符\n。
 
 ```
-api.huobi.pro\n
+api.zhaobi.pro\n
 ```
 
 4. 访问方法的路径，后面添加换行符\n。
@@ -112,7 +112,7 @@ AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx&SignatureMethod=HmacSHA256&Signatur
 
 ```
 GET\n
-api.huobi.pro\n
+api.zhaobi.pro\n
 /v1/order/orders\n
 AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=2017-05-11T15%3A19%3A30&order-id=1234567890
 ```
@@ -123,7 +123,7 @@ AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx&SignatureMethod=HmacSHA256&Signatur
 
 ```
 GET\n
-api.huobi.pro\n
+api.zhaobi.pro\n
 /v1/order/orders\n
 AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=2017-05-11T15%3A19%3A30&order-id=1234567890
 ```
@@ -146,5 +146,5 @@ b0xxxxxx-c6xxxxxx-94xxxxxx-dxxxx
 8. 最终，发送到服务器的 API 请求应该为：
 
 ```
-https://api.huobi.pro/v1/order/orders?AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx&order-id=1234567890&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=2017-05-11T15%3A19%3A30&Signature=4F65x5A2bLyMWVQj3Aqp%2BB4w%2BivaA7n5Oi2SuYtCJ9o%3D
+https://api.zhaobi.pro/v1/order/orders?AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx&order-id=1234567890&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=2017-05-11T15%3A19%3A30&Signature=4F65x5A2bLyMWVQj3Aqp%2BB4w%2BivaA7n5Oi2SuYtCJ9o%3D
 ```

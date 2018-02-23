@@ -25,4 +25,4 @@
 * [错误代码](REST_error_code)<br>
 * [代码示例](https://github.com/huobiapi/REST-API-demos)<br>
 
-##### huobi.com站原有接口已下线，请使用上述接口来访问Pro站
+##### zhaobi.com站原有接口 

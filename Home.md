@@ -1,10 +1,10 @@
 目前关于apikey申请和修改，请在“账户 - API管理”页面进行相关操作。
 
-支持**所有在火币Pro站交易中**的交易对
+支持**所有在zhaobi站交易中**的交易对
 
-域名建议：国内服务器建议使用api.huobipro.com，其它服务器建议使用api.huobi.pro
+域名建议：国内服务器建议使用api.zhaobi.com，其它服务器建议使用api.zhaobi.pro
 
-常见问题请参考[FAQ](https://github.com/huobiapi/API-FAQ/wiki)
+常见问题请参考[FAQ](https://github.com/zhaobi/API-FAQ/wiki)
 
 # WebSocket行情API<br>
  >  **适用于 huobi.pro**<br>
